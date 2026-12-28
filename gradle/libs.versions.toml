@@ -99,4 +99,4 @@ kafka-connect = ["kafka-clients", "kafka-connect-api", "kafka-connect-json", "ka
 
 
 [plugins]
-nebula-release = "nebula.release:17.2.2"
+nebula-release = "nebula.release:21.2.0"
